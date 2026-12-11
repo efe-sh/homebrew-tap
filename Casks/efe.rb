@@ -16,6 +16,7 @@ cask "efe" do
   end
 
   auto_updates true
+  depends_on macos: :monterey
 
   app "Efe.app"
   binary "#{appdir}/Efe.app/Contents/MacOS/efe"
