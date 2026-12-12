@@ -1,9 +1,9 @@
 cask "efe" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.3"
-  sha256 arm:   "9fa02a6828a9d1baf7c207d4639b78987946fd9645dd1d376ddbcb6323a22232",
-         intel: "f47d1c3c8a72be79a731fc28920b242d75e010f3701a1af209f30fcbd09fa7a6"
+  version "0.1.4"
+  sha256 arm:   "e8207c6e364c54a34957507e9c1d94f9a800f5f9c85c4f1729f811adb2bdbc07",
+         intel: "83401a5ff64e3405fef4597a8580718b77d572693cac69a5e40c11c022a7f417"
 
   url "https://download.efe.sh/v#{version}/Efe_#{version}_#{arch}.dmg"
   name "Efe"
